@@ -1,0 +1,27 @@
+[
+  {
+    "_id": "u1",
+    "name": "Administrator",
+    "email": "admin@mobiosmarthub.com",
+    "password": "$2b$10$61mbdkusxVVVznPKi5RgNeDOS2J5qOslk4r4DON5adKiYnDpbyRHG",
+    "isAdmin": true,
+    "createdAt": "2026-03-06T07:17:24.251Z"
+  },
+  {
+    "_id": "u3",
+    "name": "dev vaghani",
+    "email": "23se02ml214@ppsu.ac.in",
+    "password": "$2b$10$wkJ7iTvNkn7ttaJFJnA6XOszVSFVGrA0dwUSL3Z2SMqDzwFcbaOmy",
+    "isAdmin": false
+  },
+  {
+    "_id": "u4",
+    "name": "dev vaghani",
+    "email": "23se02se171@gmail.com",
+    "password": "$2b$10$9i54OqjIGwpr./IACA9L.OcVKNKaucaFwdPbjgfltHMHuGmBsvJXy",
+    "isAdmin": false,
+    "phone": "09328999598",
+    "addresses": [],
+    "preferences": {}
+  }
+]

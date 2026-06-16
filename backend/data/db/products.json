@@ -1,0 +1,1663 @@
+[
+  {
+    "_id": "p1",
+    "name": "iPhone 14",
+    "image": "/images/phones/apple-iphone-14.jpg",
+    "images": [
+      "/images/phones/apple-iphone-14.jpg",
+      "/images/phones/apple-iphone-14.jpg",
+      "/images/phones/apple-iphone-14.jpg"
+    ],
+    "brand": "Apple",
+    "category": "Smartphone",
+    "description": "Awesome battery life. Advanced camera system.",
+    "price": 59900,
+    "countInStock": 50,
+    "rating": 4.6,
+    "numReviews": 120,
+    "isFeatured": false,
+    "isBestSeller": true,
+    "specs": {
+      "RAM": "6GB",
+      "Storage": "128GB"
+    },
+    "storageOptions": [
+      {
+        "storage": "128GB",
+        "price": 59900,
+        "originalPrice": 64900,
+        "inStock": true,
+        "countInStock": 50
+      },
+      {
+        "storage": "256GB",
+        "price": 69900,
+        "originalPrice": 74900,
+        "inStock": true,
+        "countInStock": 35
+      },
+      {
+        "storage": "512GB",
+        "price": 89900,
+        "originalPrice": 94900,
+        "inStock": true,
+        "countInStock": 20
+      }
+    ],
+    "features": [
+      "6.1-inch Super Retina XDR display",
+      "Advanced dual-camera system with 12MP Main and Ultra Wide",
+      "Cinematic mode for recording videos with shallow depth of field",
+      "A15 Bionic chip with 5-core GPU",
+      "Up to 20 hours video playback",
+      "Face ID for secure authentication",
+      "Water resistant to 6 meters for up to 30 minutes",
+      "5G capable with more bands for better coverage",
+      "iOS 16 with new personalization features",
+      "Available in 5 stunning colors"
+    ],
+    "reviews": []
+  },
+  {
+    "_id": "p2",
+    "name": "iPhone 14 Plus",
+    "image": "/images/phones/apple-iphone-14-plus.jpg",
+    "brand": "Apple",
+    "category": "Smartphone",
+    "description": "Think big with a larger 6.7-inch display.",
+    "price": 64900,
+    "countInStock": 25,
+    "rating": 4.5,
+    "numReviews": 85,
+    "isFeatured": false,
+    "isBestSeller": false,
+    "specs": {
+      "RAM": "6GB",
+      "Storage": "128GB"
+    },
+    "features": [
+      "6.7-inch Super Retina XDR display - largest iPhone display",
+      "Advanced dual-camera system with improved low-light performance",
+      "Cinematic mode with 4K Dolby Vision HDR",
+      "A15 Bionic chip with 5-core GPU for smooth performance",
+      "Up to 26 hours video playback - longest battery life",
+      "Face ID with TrueDepth camera",
+      "Ceramic Shield front for 4x better drop performance",
+      "5G connectivity with global roaming",
+      "MagSafe and wireless charging support",
+      "Premium aluminum design with color-matched back glass"
+    ],
+    "reviews": [],
+    "storageOptions": [
+      {
+        "storage": "128GB",
+        "price": 64900,
+        "originalPrice": 70092,
+        "inStock": true,
+        "countInStock": 25
+      },
+      {
+        "storage": "256GB",
+        "price": 75933,
+        "originalPrice": 82008,
+        "inStock": true,
+        "countInStock": 18
+      },
+      {
+        "storage": "512GB",
+        "price": 97350,
+        "originalPrice": 105138,
+        "inStock": true,
+        "countInStock": 10
+      }
+    ]
+  },
+  {
+    "_id": "p3",
+    "name": "iPhone 14 Pro",
+    "image": "/images/phones/apple-iphone-14-pro.jpg",
+    "brand": "Apple",
+    "category": "Smartphone",
+    "description": "Dynamic Island. A magical new way to interact with iPhone.",
+    "price": 99900,
+    "countInStock": 30,
+    "rating": 4.8,
+    "numReviews": 320,
+    "isFeatured": false,
+    "isBestSeller": true,
+    "specs": {
+      "RAM": "6GB",
+      "Storage": "128GB"
+    },
+    "features": [
+      "6.1-inch Super Retina XDR display with ProMotion",
+      "Dynamic Island - innovative way to interact with iPhone",
+      "Pro camera system with 48MP Main camera",
+      "3x Telephoto camera with improved zoom",
+      "A16 Bionic chip - ultimate smartphone chip",
+      "Always-On display with Lock Screen widgets",
+      "ProRAW and ProRes video recording",
+      "Action mode for incredibly smooth handheld videos",
+      "Up to 23 hours video playback",
+      "Titanium design with textured matte glass back"
+    ],
+    "reviews": [],
+    "storageOptions": [
+      {
+        "storage": "128GB",
+        "price": 99900,
+        "originalPrice": 107892,
+        "inStock": true,
+        "countInStock": 30
+      },
+      {
+        "storage": "256GB",
+        "price": 116883,
+        "originalPrice": 126234,
+        "inStock": true,
+        "countInStock": 21
+      },
+      {
+        "storage": "512GB",
+        "price": 149850,
+        "originalPrice": 161838,
+        "inStock": true,
+        "countInStock": 12
+      }
+    ]
+  },
+  {
+    "_id": "p4",
+    "name": "iPhone 14 Pro Max",
+    "image": "/images/phones/apple-iphone-14-pro-max-.jpg",
+    "brand": "Apple",
+    "category": "Smartphone",
+    "description": "Pro camera system. 48MP Main. Up to 4x resolution.",
+    "price": 109900,
+    "countInStock": 15,
+    "rating": 4.9,
+    "numReviews": 450,
+    "isFeatured": false,
+    "isBestSeller": true,
+    "specs": {
+      "RAM": "6GB",
+      "Storage": "128GB"
+    },
+    "reviews": [],
+    "features": [
+      "6.1-inch Super Retina XDR display",
+      "Advanced dual-camera system with 12MP Main and Ultra Wide",
+      "Cinematic mode for recording videos with shallow depth of field",
+      "A15 Bionic chip with 5-core GPU",
+      "Up to 20 hours video playback",
+      "Face ID for secure authentication",
+      "Water resistant to 6 meters for up to 30 minutes",
+      "5G capable with more bands for better coverage"
+    ],
+    "storageOptions": [
+      {
+        "storage": "128GB",
+        "price": 109900,
+        "originalPrice": 118692,
+        "inStock": true,
+        "countInStock": 15
+      },
+      {
+        "storage": "256GB",
+        "price": 128583,
+        "originalPrice": 138870,
+        "inStock": true,
+        "countInStock": 11
+      },
+      {
+        "storage": "512GB",
+        "price": 164850,
+        "originalPrice": 178038,
+        "inStock": true,
+        "countInStock": 6
+      }
+    ]
+  },
+  {
+    "_id": "p5",
+    "name": "iPhone 15",
+    "image": "/images/phones/apple-iphone-15.jpg",
+    "brand": "Apple",
+    "category": "Smartphone",
+    "description": "Dynamic Island, 48MP Main camera, and USB-C.",
+    "price": 79900,
+    "countInStock": 40,
+    "rating": 4.7,
+    "numReviews": 210,
+    "isFeatured": false,
+    "isBestSeller": true,
+    "specs": {
+      "RAM": "6GB",
+      "Storage": "128GB"
+    },
+    "reviews": [],
+    "features": [
+      "6.1-inch Super Retina XDR display",
+      "Dynamic Island for intuitive interactions",
+      "48MP Main camera with 2x Telephoto",
+      "A16 Bionic chip for powerful performance",
+      "USB-C connector for universal compatibility",
+      "Action Button for customizable shortcuts",
+      "Up to 20 hours video playbook",
+      "Advanced computational photography"
+    ],
+    "storageOptions": [
+      {
+        "storage": "128GB",
+        "price": 79900,
+        "originalPrice": 86292,
+        "inStock": true,
+        "countInStock": 40
+      },
+      {
+        "storage": "256GB",
+        "price": 91885,
+        "originalPrice": 99236,
+        "inStock": true,
+        "countInStock": 32
+      },
+      {
+        "storage": "512GB",
+        "price": 115855,
+        "originalPrice": 125123,
+        "inStock": true,
+        "countInStock": 20
+      }
+    ]
+  },
+  {
+    "_id": "p6",
+    "name": "iPhone 15 Plus",
+    "image": "/images/phones/apple-iphone-15-plus-.jpg",
+    "brand": "Apple",
+    "category": "Smartphone",
+    "description": "Color-infused glass and aluminum design.",
+    "price": 89900,
+    "countInStock": 20,
+    "rating": 4.6,
+    "numReviews": 150,
+    "isFeatured": false,
+    "isBestSeller": false,
+    "specs": {
+      "RAM": "6GB",
+      "Storage": "128GB"
+    },
+    "reviews": [],
+    "features": [
+      "6.1-inch Super Retina XDR display",
+      "Dynamic Island for intuitive interactions",
+      "48MP Main camera with 2x Telephoto",
+      "A16 Bionic chip for powerful performance",
+      "USB-C connector for universal compatibility",
+      "Action Button for customizable shortcuts",
+      "Up to 20 hours video playbook",
+      "Advanced computational photography"
+    ],
+    "storageOptions": [
+      {
+        "storage": "128GB",
+        "price": 89900,
+        "originalPrice": 97092,
+        "inStock": true,
+        "countInStock": 20
+      },
+      {
+        "storage": "256GB",
+        "price": 103385,
+        "originalPrice": 111656,
+        "inStock": true,
+        "countInStock": 16
+      },
+      {
+        "storage": "512GB",
+        "price": 130355,
+        "originalPrice": 140783,
+        "inStock": true,
+        "countInStock": 10
+      }
+    ]
+  },
+  {
+    "_id": "p7",
+    "name": "iPhone 15 Pro",
+    "image": "/images/phones/apple-iphone-15-pro.jpg",
+    "brand": "Apple",
+    "category": "Smartphone",
+    "description": "Forged in titanium.",
+    "price": 134900,
+    "countInStock": 30,
+    "rating": 4.8,
+    "numReviews": 120,
+    "isFeatured": true,
+    "isBestSeller": true,
+    "specs": {
+      "RAM": "8GB",
+      "Storage": "128GB"
+    },
+    "reviews": [],
+    "features": [
+      "6.1-inch Super Retina XDR display",
+      "Dynamic Island for intuitive interactions",
+      "48MP Main camera with 2x Telephoto",
+      "A16 Bionic chip for powerful performance",
+      "USB-C connector for universal compatibility",
+      "Action Button for customizable shortcuts",
+      "Up to 20 hours video playbook",
+      "Advanced computational photography"
+    ],
+    "storageOptions": [
+      {
+        "storage": "128GB",
+        "price": 134900,
+        "originalPrice": 145692,
+        "inStock": true,
+        "countInStock": 30
+      },
+      {
+        "storage": "256GB",
+        "price": 155135,
+        "originalPrice": 167546,
+        "inStock": true,
+        "countInStock": 24
+      },
+      {
+        "storage": "512GB",
+        "price": 195605,
+        "originalPrice": 211253,
+        "inStock": true,
+        "countInStock": 15
+      }
+    ]
+  },
+  {
+    "_id": "p8",
+    "name": "iPhone 15 Pro Max",
+    "image": "/images/phones/apple-iphone-15-pro-max.jpg",
+    "brand": "Apple",
+    "category": "Smartphone",
+    "description": "The ultimate iPhone with titanium design and A17 Pro chip.",
+    "price": 159900,
+    "countInStock": 25,
+    "rating": 4.9,
+    "numReviews": 140,
+    "isFeatured": true,
+    "isBestSeller": true,
+    "specs": {
+      "RAM": "8GB",
+      "Storage": "128GB"
+    },
+    "reviews": [],
+    "features": [
+      "6.1-inch Super Retina XDR display",
+      "Dynamic Island for intuitive interactions",
+      "48MP Main camera with 2x Telephoto",
+      "A16 Bionic chip for powerful performance",
+      "USB-C connector for universal compatibility",
+      "Action Button for customizable shortcuts",
+      "Up to 20 hours video playbook",
+      "Advanced computational photography"
+    ],
+    "storageOptions": [
+      {
+        "storage": "128GB",
+        "price": 159900,
+        "originalPrice": 172692,
+        "inStock": true,
+        "countInStock": 25
+      },
+      {
+        "storage": "256GB",
+        "price": 183885,
+        "originalPrice": 198596,
+        "inStock": true,
+        "countInStock": 20
+      },
+      {
+        "storage": "512GB",
+        "price": 231855,
+        "originalPrice": 250403,
+        "inStock": true,
+        "countInStock": 13
+      }
+    ]
+  },
+  {
+    "_id": "p9",
+    "name": "iPhone 16",
+    "image": "/images/phones/apple-iphone-16.jpg",
+    "brand": "Apple",
+    "category": "Smartphone",
+    "description": "The next generation iPhone.",
+    "price": 89900,
+    "countInStock": 45,
+    "rating": 4.7,
+    "numReviews": 50,
+    "isFeatured": false,
+    "isBestSeller": true,
+    "specs": {
+      "RAM": "8GB",
+      "Storage": "128GB"
+    },
+    "reviews": [],
+    "features": [
+      "6.1-inch Super Retina XDR display",
+      "A18 chip built for Apple Intelligence",
+      "Advanced dual-camera system with 48MP Fusion camera",
+      "Camera Control for quick camera access",
+      "Action Button for instant shortcuts",
+      "Apple Intelligence for enhanced productivity",
+      "Up to 22 hours video playback",
+      "Aerospace-grade aluminum design"
+    ],
+    "storageOptions": [
+      {
+        "storage": "128GB",
+        "price": 89900,
+        "originalPrice": 97092,
+        "inStock": true,
+        "countInStock": 45
+      },
+      {
+        "storage": "256GB",
+        "price": 100688,
+        "originalPrice": 108743,
+        "inStock": true,
+        "countInStock": 36
+      },
+      {
+        "storage": "512GB",
+        "price": 125860,
+        "originalPrice": 135929,
+        "inStock": true,
+        "countInStock": 27
+      },
+      {
+        "storage": "1TB",
+        "price": 161820,
+        "originalPrice": 174766,
+        "inStock": true,
+        "countInStock": 14
+      }
+    ]
+  },
+  {
+    "_id": "p10",
+    "name": "iPhone 16 Plus",
+    "image": "/images/phones/apple-iphone-16-plus.jpg",
+    "brand": "Apple",
+    "category": "Smartphone",
+    "description": "Bigger battery, better screen.",
+    "price": 99900,
+    "countInStock": 35,
+    "rating": 4.6,
+    "numReviews": 30,
+    "isFeatured": false,
+    "isBestSeller": false,
+    "specs": {
+      "RAM": "8GB",
+      "Storage": "128GB"
+    },
+    "reviews": [],
+    "features": [
+      "6.1-inch Super Retina XDR display",
+      "A18 chip built for Apple Intelligence",
+      "Advanced dual-camera system with 48MP Fusion camera",
+      "Camera Control for quick camera access",
+      "Action Button for instant shortcuts",
+      "Apple Intelligence for enhanced productivity",
+      "Up to 22 hours video playback",
+      "Aerospace-grade aluminum design"
+    ],
+    "storageOptions": [
+      {
+        "storage": "128GB",
+        "price": 99900,
+        "originalPrice": 107892,
+        "inStock": true,
+        "countInStock": 35
+      },
+      {
+        "storage": "256GB",
+        "price": 111888,
+        "originalPrice": 120839,
+        "inStock": true,
+        "countInStock": 28
+      },
+      {
+        "storage": "512GB",
+        "price": 139860,
+        "originalPrice": 151049,
+        "inStock": true,
+        "countInStock": 21
+      },
+      {
+        "storage": "1TB",
+        "price": 179820,
+        "originalPrice": 194206,
+        "inStock": true,
+        "countInStock": 11
+      }
+    ]
+  },
+  {
+    "_id": "p11",
+    "name": "iPhone 16 Pro",
+    "image": "/images/phones/apple-iphone-16-pro.jpg",
+    "brand": "Apple",
+    "category": "Smartphone",
+    "description": "Pro performance built for Apple Intelligence.",
+    "price": 144900,
+    "countInStock": 50,
+    "rating": 4.8,
+    "numReviews": 70,
+    "isFeatured": true,
+    "isBestSeller": true,
+    "specs": {
+      "RAM": "8GB",
+      "Storage": "128GB"
+    },
+    "features": [
+      "6.3-inch Super Retina XDR display with ProMotion",
+      "A18 Pro chip built for Apple Intelligence",
+      "Advanced Pro camera system with 48MP Fusion camera",
+      "5x Telephoto camera with tetraprism design",
+      "Camera Control for quick access to camera tools",
+      "4K120 fps Dolby Vision video recording",
+      "Apple Intelligence for enhanced productivity",
+      "Action Button for customizable quick actions",
+      "Up to 27 hours video playback",
+      "Grade 5 titanium design with refined finish"
+    ],
+    "reviews": [],
+    "storageOptions": [
+      {
+        "storage": "128GB",
+        "price": 144900,
+        "originalPrice": 156492,
+        "inStock": true,
+        "countInStock": 50
+      },
+      {
+        "storage": "256GB",
+        "price": 162288,
+        "originalPrice": 175271,
+        "inStock": true,
+        "countInStock": 40
+      },
+      {
+        "storage": "512GB",
+        "price": 202860,
+        "originalPrice": 219089,
+        "inStock": true,
+        "countInStock": 30
+      },
+      {
+        "storage": "1TB",
+        "price": 260820,
+        "originalPrice": 281686,
+        "inStock": true,
+        "countInStock": 15
+      }
+    ]
+  },
+  {
+    "_id": "p12",
+    "name": "iPhone 16 Pro Max",
+    "image": "/images/phones/apple-iphone-16-pro-max.jpg",
+    "brand": "Apple",
+    "category": "Smartphone",
+    "description": "The best iPhone ever created.",
+    "price": 169900,
+    "countInStock": 40,
+    "rating": 4.9,
+    "numReviews": 90,
+    "isFeatured": true,
+    "isBestSeller": true,
+    "specs": {
+      "RAM": "8GB",
+      "Storage": "128GB"
+    },
+    "reviews": [],
+    "features": [
+      "6.1-inch Super Retina XDR display",
+      "A18 chip built for Apple Intelligence",
+      "Advanced dual-camera system with 48MP Fusion camera",
+      "Camera Control for quick camera access",
+      "Action Button for instant shortcuts",
+      "Apple Intelligence for enhanced productivity",
+      "Up to 22 hours video playback",
+      "Aerospace-grade aluminum design"
+    ],
+    "storageOptions": [
+      {
+        "storage": "128GB",
+        "price": 169900,
+        "originalPrice": 183492,
+        "inStock": true,
+        "countInStock": 40
+      },
+      {
+        "storage": "256GB",
+        "price": 190288,
+        "originalPrice": 205511,
+        "inStock": true,
+        "countInStock": 32
+      },
+      {
+        "storage": "512GB",
+        "price": 237860,
+        "originalPrice": 256889,
+        "inStock": true,
+        "countInStock": 24
+      },
+      {
+        "storage": "1TB",
+        "price": 305820,
+        "originalPrice": 330286,
+        "inStock": true,
+        "countInStock": 12
+      }
+    ]
+  },
+  {
+    "_id": "p13",
+    "name": "iPhone 17 Pro",
+    "image": "/images/phones/apple-iphone-17-pro.jpg",
+    "brand": "Apple",
+    "category": "Smartphone",
+    "description": "Concept design. Coming soon.",
+    "price": 154900,
+    "countInStock": 0,
+    "rating": 5,
+    "numReviews": 5,
+    "isFeatured": true,
+    "isBestSeller": false,
+    "specs": {
+      "RAM": "12GB",
+      "Storage": "128GB"
+    },
+    "reviews": [],
+    "features": [
+      "High-resolution display with vibrant colors",
+      "Advanced camera system with AI enhancement",
+      "Fast processor for smooth performance",
+      "Long-lasting battery with fast charging",
+      "5G connectivity for ultra-fast speeds",
+      "Premium build quality and design",
+      "Enhanced security features",
+      "Latest Android with regular updates"
+    ],
+    "storageOptions": [
+      {
+        "storage": "128GB",
+        "price": 154900,
+        "originalPrice": 167292,
+        "inStock": true,
+        "countInStock": 0
+      },
+      {
+        "storage": "256GB",
+        "price": 185880,
+        "originalPrice": 200750,
+        "inStock": true,
+        "countInStock": 0
+      }
+    ]
+  },
+  {
+    "_id": "p14",
+    "name": "iPhone 17 Pro Max",
+    "image": "/images/phones/iphone-17-pro-17-pro-max-hero.png",
+    "brand": "Apple",
+    "category": "Smartphone",
+    "description": "Concept design of the future iPhone.",
+    "price": 179900,
+    "countInStock": 0,
+    "rating": 5,
+    "numReviews": 2,
+    "isFeatured": true,
+    "isBestSeller": false,
+    "specs": {
+      "RAM": "12GB",
+      "Storage": "128GB"
+    },
+    "reviews": [],
+    "features": [
+      "High-resolution display with vibrant colors",
+      "Advanced camera system with AI enhancement",
+      "Fast processor for smooth performance",
+      "Long-lasting battery with fast charging",
+      "5G connectivity for ultra-fast speeds",
+      "Premium build quality and design",
+      "Enhanced security features",
+      "Latest Android with regular updates"
+    ],
+    "storageOptions": [
+      {
+        "storage": "128GB",
+        "price": 179900,
+        "originalPrice": 194292,
+        "inStock": true,
+        "countInStock": 0
+      },
+      {
+        "storage": "256GB",
+        "price": 215880,
+        "originalPrice": 233150,
+        "inStock": true,
+        "countInStock": 0
+      }
+    ]
+  },
+  {
+    "_id": "p15",
+    "name": "Samsung Galaxy S22 5G",
+    "image": "/images/phones/samsung-galaxy-s22-5g.jpg",
+    "brand": "Samsung",
+    "category": "Smartphone",
+    "description": "The new epic standard.",
+    "price": 49900,
+    "countInStock": 10,
+    "rating": 4.4,
+    "numReviews": 300,
+    "isFeatured": false,
+    "isBestSeller": true,
+    "specs": {
+      "RAM": "8GB",
+      "Storage": "128GB"
+    },
+    "reviews": [],
+    "features": [
+      "Dynamic AMOLED 2X display with 120Hz",
+      "Snapdragon 8 Gen 1 processor",
+      "Triple camera system with improved night mode",
+      "8K video recording capability",
+      "S Pen support (Ultra model)",
+      "5G connectivity with Wi-Fi 6E",
+      "Fast wireless charging and reverse charging",
+      "One UI with enhanced customization"
+    ],
+    "storageOptions": [
+      {
+        "storage": "128GB",
+        "price": 49900,
+        "originalPrice": 53892,
+        "inStock": true,
+        "countInStock": 10
+      },
+      {
+        "storage": "256GB",
+        "price": 59880,
+        "originalPrice": 64670,
+        "inStock": true,
+        "countInStock": 7
+      },
+      {
+        "storage": "512GB",
+        "price": 79840,
+        "originalPrice": 86227,
+        "inStock": true,
+        "countInStock": 4
+      }
+    ]
+  },
+  {
+    "_id": "p16",
+    "name": "Samsung Galaxy S22 Plus 5G",
+    "image": "/images/phones/samsung-galaxy-s22-plus-5g.jpg",
+    "brand": "Samsung",
+    "category": "Smartphone",
+    "description": "More room to view.",
+    "price": 59900,
+    "countInStock": 5,
+    "rating": 4.5,
+    "numReviews": 120,
+    "isFeatured": false,
+    "isBestSeller": false,
+    "specs": {
+      "RAM": "8GB",
+      "Storage": "128GB"
+    },
+    "reviews": [],
+    "features": [
+      "Dynamic AMOLED 2X display with 120Hz",
+      "Snapdragon 8 Gen 1 processor",
+      "Triple camera system with improved night mode",
+      "8K video recording capability",
+      "S Pen support (Ultra model)",
+      "5G connectivity with Wi-Fi 6E",
+      "Fast wireless charging and reverse charging",
+      "One UI with enhanced customization"
+    ],
+    "storageOptions": [
+      {
+        "storage": "128GB",
+        "price": 59900,
+        "originalPrice": 64692,
+        "inStock": true,
+        "countInStock": 5
+      },
+      {
+        "storage": "256GB",
+        "price": 71880,
+        "originalPrice": 77630,
+        "inStock": true,
+        "countInStock": 4
+      },
+      {
+        "storage": "512GB",
+        "price": 95840,
+        "originalPrice": 103507,
+        "inStock": true,
+        "countInStock": 2
+      }
+    ]
+  },
+  {
+    "_id": "p17",
+    "name": "Samsung Galaxy S22 Ultra 5G",
+    "image": "/images/phones/samsung-galaxy-s22-ultra-5g.jpg",
+    "brand": "Samsung",
+    "category": "Smartphone",
+    "description": "The first Galaxy S with built-in S Pen.",
+    "price": 79900,
+    "countInStock": 15,
+    "rating": 4.7,
+    "numReviews": 250,
+    "isFeatured": false,
+    "isBestSeller": true,
+    "specs": {
+      "RAM": "12GB",
+      "Storage": "128GB"
+    },
+    "reviews": [],
+    "features": [
+      "Dynamic AMOLED 2X display with 120Hz",
+      "Snapdragon 8 Gen 1 processor",
+      "Triple camera system with improved night mode",
+      "8K video recording capability",
+      "S Pen support (Ultra model)",
+      "5G connectivity with Wi-Fi 6E",
+      "Fast wireless charging and reverse charging",
+      "One UI with enhanced customization"
+    ],
+    "storageOptions": [
+      {
+        "storage": "128GB",
+        "price": 79900,
+        "originalPrice": 86292,
+        "inStock": true,
+        "countInStock": 15
+      },
+      {
+        "storage": "256GB",
+        "price": 95880,
+        "originalPrice": 103550,
+        "inStock": true,
+        "countInStock": 11
+      },
+      {
+        "storage": "512GB",
+        "price": 127840,
+        "originalPrice": 138067,
+        "inStock": true,
+        "countInStock": 6
+      }
+    ]
+  },
+  {
+    "_id": "p18",
+    "name": "Samsung Galaxy S23 Plus 5G",
+    "image": "/images/phones/samsung-galaxy-s23-plus-5g.jpg",
+    "brand": "Samsung",
+    "category": "Smartphone",
+    "description": "Share the epic.",
+    "price": 84900,
+    "countInStock": 22,
+    "rating": 4.6,
+    "numReviews": 110,
+    "isFeatured": false,
+    "isBestSeller": false,
+    "specs": {
+      "RAM": "8GB",
+      "Storage": "128GB"
+    },
+    "reviews": [],
+    "features": [
+      "High-resolution display with vibrant colors",
+      "Advanced camera system with AI enhancement",
+      "Fast processor for smooth performance",
+      "Long-lasting battery with fast charging",
+      "5G connectivity for ultra-fast speeds",
+      "Premium build quality and design",
+      "Enhanced security features",
+      "Latest Android with regular updates"
+    ],
+    "storageOptions": [
+      {
+        "storage": "128GB",
+        "price": 84900,
+        "originalPrice": 91692,
+        "inStock": true,
+        "countInStock": 22
+      },
+      {
+        "storage": "256GB",
+        "price": 101880,
+        "originalPrice": 110030,
+        "inStock": true,
+        "countInStock": 15
+      },
+      {
+        "storage": "512GB",
+        "price": 135840,
+        "originalPrice": 146707,
+        "inStock": true,
+        "countInStock": 9
+      }
+    ]
+  },
+  {
+    "_id": "p19",
+    "name": "Samsung Galaxy S23 Ultra 5G",
+    "image": "/images/phones/samsung-galaxy-s23-ultra-5g.jpg",
+    "brand": "Samsung",
+    "category": "Smartphone",
+    "description": "Epic nights are coming.",
+    "price": 109900,
+    "countInStock": 30,
+    "rating": 4.8,
+    "numReviews": 190,
+    "isFeatured": true,
+    "isBestSeller": true,
+    "specs": {
+      "RAM": "12GB",
+      "Storage": "128GB"
+    },
+    "reviews": [],
+    "features": [
+      "High-resolution display with vibrant colors",
+      "Advanced camera system with AI enhancement",
+      "Fast processor for smooth performance",
+      "Long-lasting battery with fast charging",
+      "5G connectivity for ultra-fast speeds",
+      "Premium build quality and design",
+      "Enhanced security features",
+      "Latest Android with regular updates"
+    ],
+    "storageOptions": [
+      {
+        "storage": "128GB",
+        "price": 109900,
+        "originalPrice": 118692,
+        "inStock": true,
+        "countInStock": 30
+      },
+      {
+        "storage": "256GB",
+        "price": 131880,
+        "originalPrice": 142430,
+        "inStock": true,
+        "countInStock": 21
+      },
+      {
+        "storage": "512GB",
+        "price": 175840,
+        "originalPrice": 189907,
+        "inStock": true,
+        "countInStock": 12
+      }
+    ]
+  },
+  {
+    "_id": "p20",
+    "name": "Samsung Galaxy S24 5G",
+    "image": "/images/phones/samsung-galaxy-s24-5g-sm-s921.jpg",
+    "brand": "Samsung",
+    "category": "Smartphone",
+    "description": "Galaxy AI is here.",
+    "price": 79999,
+    "countInStock": 40,
+    "rating": 4.7,
+    "numReviews": 80,
+    "isFeatured": false,
+    "isBestSeller": true,
+    "specs": {
+      "RAM": "8GB",
+      "Storage": "128GB"
+    },
+    "reviews": [],
+    "features": [
+      "Dynamic AMOLED 2X display with adaptive refresh rate",
+      "Snapdragon 8 Gen 3 for Galaxy processor",
+      "Galaxy AI with advanced photo editing",
+      "200MP main camera with Space Zoom",
+      "Circle to Search with Google",
+      "Live Translate for real-time conversations",
+      "Enhanced S Pen functionality (Ultra model)",
+      "7 years of security updates"
+    ],
+    "storageOptions": [
+      {
+        "storage": "128GB",
+        "price": 79999,
+        "originalPrice": 86399,
+        "inStock": true,
+        "countInStock": 40
+      },
+      {
+        "storage": "256GB",
+        "price": 95999,
+        "originalPrice": 103679,
+        "inStock": true,
+        "countInStock": 28
+      },
+      {
+        "storage": "512GB",
+        "price": 127998,
+        "originalPrice": 138238,
+        "inStock": true,
+        "countInStock": 16
+      }
+    ]
+  },
+  {
+    "_id": "p21",
+    "name": "Samsung Galaxy S24 Plus 5G",
+    "image": "/images/phones/samsung-galaxy-s24-plus-5g-sm-s926.jpg",
+    "brand": "Samsung",
+    "category": "Smartphone",
+    "description": "More screen, more AI.",
+    "price": 99999,
+    "countInStock": 25,
+    "rating": 4.7,
+    "numReviews": 60,
+    "isFeatured": false,
+    "isBestSeller": false,
+    "specs": {
+      "RAM": "12GB",
+      "Storage": "128GB"
+    },
+    "reviews": [],
+    "features": [
+      "Dynamic AMOLED 2X display with adaptive refresh rate",
+      "Snapdragon 8 Gen 3 for Galaxy processor",
+      "Galaxy AI with advanced photo editing",
+      "200MP main camera with Space Zoom",
+      "Circle to Search with Google",
+      "Live Translate for real-time conversations",
+      "Enhanced S Pen functionality (Ultra model)",
+      "7 years of security updates"
+    ],
+    "storageOptions": [
+      {
+        "storage": "128GB",
+        "price": 99999,
+        "originalPrice": 107999,
+        "inStock": true,
+        "countInStock": 25
+      },
+      {
+        "storage": "256GB",
+        "price": 119999,
+        "originalPrice": 129599,
+        "inStock": true,
+        "countInStock": 18
+      },
+      {
+        "storage": "512GB",
+        "price": 159998,
+        "originalPrice": 172798,
+        "inStock": true,
+        "countInStock": 10
+      }
+    ]
+  },
+  {
+    "_id": "p22",
+    "name": "Samsung Galaxy S24 Ultra",
+    "image": "/images/phones/samsung-galaxy-s24-ultra-5g-sm-s928-stylus.jpg",
+    "brand": "Samsung",
+    "category": "Smartphone",
+    "description": "Welcome to the era of mobile AI.",
+    "price": 129999,
+    "countInStock": 30,
+    "rating": 4.9,
+    "numReviews": 95,
+    "isFeatured": true,
+    "isBestSeller": true,
+    "specs": {
+      "RAM": "12GB",
+      "Storage": "128GB"
+    },
+    "reviews": [],
+    "features": [
+      "Dynamic AMOLED 2X display with adaptive refresh rate",
+      "Snapdragon 8 Gen 3 for Galaxy processor",
+      "Galaxy AI with advanced photo editing",
+      "200MP main camera with Space Zoom",
+      "Circle to Search with Google",
+      "Live Translate for real-time conversations",
+      "Enhanced S Pen functionality (Ultra model)",
+      "7 years of security updates"
+    ],
+    "storageOptions": [
+      {
+        "storage": "128GB",
+        "price": 129999,
+        "originalPrice": 140399,
+        "inStock": true,
+        "countInStock": 30
+      },
+      {
+        "storage": "256GB",
+        "price": 155999,
+        "originalPrice": 168479,
+        "inStock": true,
+        "countInStock": 21
+      },
+      {
+        "storage": "512GB",
+        "price": 207998,
+        "originalPrice": 224638,
+        "inStock": true,
+        "countInStock": 12
+      }
+    ]
+  },
+  {
+    "_id": "p23",
+    "name": "Samsung Galaxy S25",
+    "image": "/images/phones/samsung-galaxy-s25-sm-s931.jpg",
+    "brand": "Samsung",
+    "category": "Smartphone",
+    "description": "The next evolution in AI smartphones.",
+    "price": 84999,
+    "countInStock": 60,
+    "rating": 4.8,
+    "numReviews": 20,
+    "isFeatured": true,
+    "isBestSeller": true,
+    "specs": {
+      "RAM": "12GB",
+      "Storage": "128GB"
+    },
+    "reviews": [],
+    "features": [
+      "Dynamic AMOLED 2X display with 120Hz",
+      "Snapdragon 8 Elite processor",
+      "Advanced Galaxy AI features",
+      "Improved camera system with AI enhancement",
+      "Enhanced S Pen with lower latency",
+      "5000mAh battery with fast charging",
+      "One UI 7 with new design language",
+      "Titanium build quality (Ultra model)"
+    ],
+    "storageOptions": [
+      {
+        "storage": "128GB",
+        "price": 84999,
+        "originalPrice": 91799,
+        "inStock": true,
+        "countInStock": 60
+      },
+      {
+        "storage": "256GB",
+        "price": 101999,
+        "originalPrice": 110159,
+        "inStock": true,
+        "countInStock": 42
+      },
+      {
+        "storage": "512GB",
+        "price": 135998,
+        "originalPrice": 146878,
+        "inStock": true,
+        "countInStock": 24
+      }
+    ]
+  },
+  {
+    "_id": "p24",
+    "name": "Samsung Galaxy S25 Plus",
+    "image": "/images/phones/samsung-galaxy-s25-plus-sm-s936.jpg",
+    "brand": "Samsung",
+    "category": "Smartphone",
+    "description": "Larger canvas for peak productivity.",
+    "price": 104999,
+    "countInStock": 45,
+    "rating": 4.8,
+    "numReviews": 15,
+    "isFeatured": false,
+    "isBestSeller": false,
+    "specs": {
+      "RAM": "12GB",
+      "Storage": "128GB"
+    },
+    "reviews": [],
+    "features": [
+      "Dynamic AMOLED 2X display with 120Hz",
+      "Snapdragon 8 Elite processor",
+      "Advanced Galaxy AI features",
+      "Improved camera system with AI enhancement",
+      "Enhanced S Pen with lower latency",
+      "5000mAh battery with fast charging",
+      "One UI 7 with new design language",
+      "Titanium build quality (Ultra model)"
+    ],
+    "storageOptions": [
+      {
+        "storage": "128GB",
+        "price": 104999,
+        "originalPrice": 113399,
+        "inStock": true,
+        "countInStock": 45
+      },
+      {
+        "storage": "256GB",
+        "price": 125999,
+        "originalPrice": 136079,
+        "inStock": true,
+        "countInStock": 31
+      },
+      {
+        "storage": "512GB",
+        "price": 167998,
+        "originalPrice": 181438,
+        "inStock": true,
+        "countInStock": 18
+      }
+    ]
+  },
+  {
+    "_id": "p25",
+    "name": "Samsung Galaxy S25 Ultra",
+    "image": "/images/phones/samsung-galaxy-s25-ultra-sm-s938.jpg",
+    "brand": "Samsung",
+    "category": "Smartphone",
+    "description": "The ultimate flagship experience.",
+    "price": 134999,
+    "countInStock": 50,
+    "rating": 5,
+    "numReviews": 40,
+    "isFeatured": true,
+    "isBestSeller": true,
+    "specs": {
+      "RAM": "16GB",
+      "Storage": "128GB"
+    },
+    "features": [
+      "6.8-inch Dynamic AMOLED 2X display with 120Hz",
+      "Snapdragon 8 Elite processor for ultimate performance",
+      "200MP main camera with advanced AI photography",
+      "100x Space Zoom with improved stabilization",
+      "Built-in S Pen with enhanced precision",
+      "16GB RAM for seamless multitasking",
+      "5000mAh battery with 45W super fast charging",
+      "Galaxy AI with advanced productivity features",
+      "Titanium frame with Gorilla Glass Victus 3",
+      "IP68 water and dust resistance"
+    ],
+    "reviews": [],
+    "storageOptions": [
+      {
+        "storage": "128GB",
+        "price": 134999,
+        "originalPrice": 145799,
+        "inStock": true,
+        "countInStock": 50
+      },
+      {
+        "storage": "256GB",
+        "price": 161999,
+        "originalPrice": 174959,
+        "inStock": true,
+        "countInStock": 35
+      },
+      {
+        "storage": "512GB",
+        "price": 215998,
+        "originalPrice": 233278,
+        "inStock": true,
+        "countInStock": 20
+      }
+    ]
+  },
+  {
+    "_id": "p26",
+    "name": "Samsung Galaxy Z Flip3 5G",
+    "image": "/images/phones/samsung-galaxy-z-flip3-5g.jpg",
+    "brand": "Samsung",
+    "category": "Smartphone",
+    "description": "A good thing just got better.",
+    "price": 49999,
+    "countInStock": 10,
+    "rating": 4.5,
+    "numReviews": 150,
+    "isFeatured": false,
+    "isBestSeller": false,
+    "specs": {
+      "RAM": "8GB",
+      "Storage": "128GB"
+    },
+    "reviews": [],
+    "features": [
+      "High-resolution display with vibrant colors",
+      "Advanced camera system with AI enhancement",
+      "Fast processor for smooth performance",
+      "Long-lasting battery with fast charging",
+      "5G connectivity for ultra-fast speeds",
+      "Premium build quality and design",
+      "Enhanced security features",
+      "Latest Android with regular updates"
+    ],
+    "storageOptions": [
+      {
+        "storage": "128GB",
+        "price": 49999,
+        "originalPrice": 53999,
+        "inStock": true,
+        "countInStock": 10
+      },
+      {
+        "storage": "256GB",
+        "price": 59999,
+        "originalPrice": 64799,
+        "inStock": true,
+        "countInStock": 7
+      }
+    ]
+  },
+  {
+    "_id": "p27",
+    "name": "Samsung Galaxy Z Fold Special Edition",
+    "image": "/images/phones/samsung-galaxy-z-fold-special-edition.jpg",
+    "brand": "Samsung",
+    "category": "Smartphone",
+    "description": "Exclusive Special Edition foldable.",
+    "price": 169999,
+    "countInStock": 5,
+    "rating": 4.7,
+    "numReviews": 10,
+    "isFeatured": true,
+    "isBestSeller": false,
+    "specs": {
+      "RAM": "16GB",
+      "Storage": "128GB"
+    },
+    "reviews": [],
+    "features": [
+      "High-resolution display with vibrant colors",
+      "Advanced camera system with AI enhancement",
+      "Fast processor for smooth performance",
+      "Long-lasting battery with fast charging",
+      "5G connectivity for ultra-fast speeds",
+      "Premium build quality and design",
+      "Enhanced security features",
+      "Latest Android with regular updates"
+    ],
+    "storageOptions": [
+      {
+        "storage": "128GB",
+        "price": 169999,
+        "originalPrice": 183599,
+        "inStock": true,
+        "countInStock": 5
+      },
+      {
+        "storage": "256GB",
+        "price": 203999,
+        "originalPrice": 220319,
+        "inStock": true,
+        "countInStock": 4
+      }
+    ]
+  },
+  {
+    "_id": "p28",
+    "name": "Samsung Galaxy Z TriFold Concept",
+    "image": "/images/phones/samsung-galaxy-z-trifold-.jpg",
+    "brand": "Samsung",
+    "category": "Smartphone",
+    "description": "The future of foldables. Tri-fold display.",
+    "price": 199999,
+    "countInStock": 0,
+    "rating": 5,
+    "numReviews": 1,
+    "isFeatured": true,
+    "isBestSeller": false,
+    "specs": {
+      "RAM": "16GB",
+      "Storage": "128GB"
+    },
+    "reviews": [],
+    "features": [
+      "High-resolution display with vibrant colors",
+      "Advanced camera system with AI enhancement",
+      "Fast processor for smooth performance",
+      "Long-lasting battery with fast charging",
+      "5G connectivity for ultra-fast speeds",
+      "Premium build quality and design",
+      "Enhanced security features",
+      "Latest Android with regular updates"
+    ],
+    "storageOptions": [
+      {
+        "storage": "128GB",
+        "price": 199999,
+        "originalPrice": 215999,
+        "inStock": true,
+        "countInStock": 0
+      },
+      {
+        "storage": "256GB",
+        "price": 239999,
+        "originalPrice": 259199,
+        "inStock": true,
+        "countInStock": 0
+      }
+    ]
+  },
+  {
+    "_id": "p29",
+    "name": "Google Pixel 9 Pro",
+    "image": "/images/phones/google-pixel-9-pro-.jpg",
+    "brand": "Google",
+    "category": "Smartphone",
+    "description": "The all-pro AI Google phone.",
+    "price": 109999,
+    "countInStock": 35,
+    "rating": 4.8,
+    "numReviews": 60,
+    "isFeatured": true,
+    "isBestSeller": true,
+    "specs": {
+      "RAM": "16GB",
+      "Storage": "128GB"
+    },
+    "features": [
+      "6.3-inch LTPO OLED display with 120Hz refresh rate",
+      "Google Tensor G4 chip with advanced AI capabilities",
+      "50MP main camera with computational photography",
+      "48MP ultrawide camera with macro focus",
+      "48MP telephoto camera with 5x optical zoom",
+      "Magic Eraser and Best Take photo features",
+      "Live Translate in 49 languages",
+      "Call Screen to filter spam calls automatically",
+      "7 years of OS and security updates",
+      "Titan M security chip for enhanced protection"
+    ],
+    "reviews": [],
+    "storageOptions": [
+      {
+        "storage": "128GB",
+        "price": 109999,
+        "originalPrice": 118799,
+        "inStock": true,
+        "countInStock": 25
+      },
+      {
+        "storage": "256GB",
+        "price": 126499,
+        "originalPrice": 136619,
+        "inStock": true,
+        "countInStock": 20
+      },
+      {
+        "storage": "512GB",
+        "price": 164999,
+        "originalPrice": 178199,
+        "inStock": true,
+        "countInStock": 13
+      }
+    ],
+    "inStock": true
+  },
+  {
+    "_id": "p30",
+    "name": "OnePlus 12",
+    "image": "/images/phones/oneplus-12.jpg",
+    "brand": "OnePlus",
+    "category": "Smartphone",
+    "description": "Smooth Beyond Belief. Powered by Snapdragon 8 Gen 3.",
+    "price": 64999,
+    "countInStock": 50,
+    "rating": 4.6,
+    "numReviews": 150,
+    "isFeatured": true,
+    "isBestSeller": true,
+    "specs": {
+      "RAM": "12GB",
+      "Storage": "128GB"
+    },
+    "reviews": [],
+    "features": [
+      "Fluid AMOLED display with high refresh rate",
+      "Snapdragon flagship processor",
+      "OxygenOS with clean interface",
+      "Warp Charge fast charging technology",
+      "Triple camera system with Hasselblad tuning",
+      "5G connectivity with dual SIM",
+      "Premium build quality with alert slider",
+      "Gaming mode for enhanced performance"
+    ],
+    "storageOptions": [
+      {
+        "storage": "128GB",
+        "price": 64999,
+        "originalPrice": 70199,
+        "inStock": true,
+        "countInStock": 50
+      },
+      {
+        "storage": "256GB",
+        "price": 76699,
+        "originalPrice": 82835,
+        "inStock": true,
+        "countInStock": 40
+      },
+      {
+        "storage": "512GB",
+        "price": 100748,
+        "originalPrice": 108808,
+        "inStock": true,
+        "countInStock": 20
+      }
+    ]
+  },
+  {
+    "_id": "p31",
+    "name": "Xiaomi 17 Ultra",
+    "image": "/images/phones/xiaomi-17-ultra.jpg",
+    "brand": "Xiaomi",
+    "category": "Smartphone",
+    "description": "Legendary optics by Leica. HyperOS powered.",
+    "price": 119999,
+    "countInStock": 20,
+    "rating": 4.8,
+    "numReviews": 30,
+    "isFeatured": true,
+    "isBestSeller": false,
+    "specs": {
+      "RAM": "16GB",
+      "Storage": "128GB"
+    },
+    "reviews": [],
+    "features": [
+      "AMOLED display with Dolby Vision",
+      "Snapdragon flagship processor",
+      "MIUI with extensive customization",
+      "Leica camera partnership",
+      "Fast charging with wireless support",
+      "Premium build materials",
+      "HyperOS for smooth performance",
+      "Advanced cooling system"
+    ],
+    "storageOptions": [
+      {
+        "storage": "128GB",
+        "price": 119999,
+        "originalPrice": 129599,
+        "inStock": true,
+        "countInStock": 20
+      },
+      {
+        "storage": "256GB",
+        "price": 143999,
+        "originalPrice": 155519,
+        "inStock": true,
+        "countInStock": 14
+      }
+    ]
+  },
+  {
+    "_id": "p32",
+    "name": "Motorola Edge 2025",
+    "image": "/images/phones/motorola-edge-2025.jpg",
+    "brand": "Motorola",
+    "category": "Smartphone",
+    "description": "Endless edge design, blazing fast performance.",
+    "price": 54999,
+    "countInStock": 35,
+    "rating": 4.5,
+    "numReviews": 45,
+    "isFeatured": false,
+    "isBestSeller": false,
+    "specs": {
+      "RAM": "8GB",
+      "Storage": "128GB"
+    },
+    "reviews": [],
+    "features": [
+      "Near-stock Android experience",
+      "Ready For desktop mode",
+      "Advanced camera with AI features",
+      "TurboPower fast charging",
+      "Water-repellent design",
+      "Moto Actions gesture controls",
+      "Dolby Atmos audio enhancement",
+      "Business-grade security features"
+    ],
+    "storageOptions": [
+      {
+        "storage": "128GB",
+        "price": 54999,
+        "originalPrice": 59399,
+        "inStock": true,
+        "countInStock": 35
+      },
+      {
+        "storage": "256GB",
+        "price": 65999,
+        "originalPrice": 71279,
+        "inStock": true,
+        "countInStock": 25
+      }
+    ]
+  }
+]

@@ -1,0 +1,241 @@
+/* ================================================================
+   PRODUCTS PAGE V2 - PREMIUM LIGHT THEME
+   ================================================================ */
+.products-page-v2 {
+  min-height: 100vh;
+  font-family: var(--font-primary);
+}
+
+/* ────────────────────────────────────────────────────────────────
+   MODERN BRAND CARD (LIGHT THEME)
+   ──────────────────────────────────────────────────────────────── */
+.brand-modern-card {
+  position: relative;
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(15px);
+  -webkit-backdrop-filter: blur(15px);
+  border: 1px solid rgba(16, 44, 87, 0.08);
+  border-radius: 40px;
+  padding: 3rem 2rem;
+  text-decoration: none;
+  color: #102C57;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  transition: all 0.5s cubic-bezier(0.23, 1, 0.32, 1);
+  overflow: hidden;
+  box-shadow: 0 10px 40px -15px rgba(16, 44, 87, 0.08);
+}
+
+.brand-modern-card:hover {
+  transform: translateY(-12px);
+  background: #ffffff;
+  border-color: var(--brand-accent);
+  box-shadow: 0 30px 60px -20px rgba(16, 44, 87, 0.1),
+              0 0 25px var(--brand-accent)22;
+}
+
+.card-top-accent {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 6px;
+  background: var(--brand-accent);
+  opacity: 0;
+  transition: opacity 0.3s;
+}
+
+.brand-modern-card:hover .card-top-accent {
+  opacity: 1;
+}
+
+/* Logo Container (Pure White Circle) */
+.brand-logo-container {
+  width: 130px;
+  height: 130px;
+  border-radius: 50%;
+  background: #ffffff;
+  border: 1px solid rgba(16, 44, 87, 0.05);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 2.5rem;
+  padding: 28px;
+  transition: all 0.5s ease;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.03);
+}
+
+.brand-modern-card:hover .brand-logo-container {
+  transform: scale(1.1);
+  box-shadow: 0 15px 30px rgba(16, 44, 87, 0.08);
+  border-color: var(--brand-accent);
+}
+
+.brand-logo-main {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.brand-emoji-main {
+  font-size: 4rem;
+}
+
+/* Content Area */
+.brand-card-content {
+  width: 100%;
+}
+
+.brand-name-title {
+  font-size: 1.75rem;
+  font-weight: 900;
+  margin-bottom: 0.5rem;
+  letter-spacing: -1px;
+  color: #102C57;
+}
+
+.brand-tagline-text {
+  font-size: 0.95rem;
+  color: #3C4B66;
+  margin-bottom: 2rem;
+  font-weight: 500;
+  opacity: 0.7;
+}
+
+/* Meta Pills */
+.brand-meta-pills {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 2.5rem;
+}
+
+.stat-pill-v2 {
+  flex: 1;
+  background: #FEFAF6;
+  border: 1px solid #EADBC8;
+  padding: 0.85rem 0.5rem;
+  border-radius: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  transition: all 0.3s ease;
+}
+
+.brand-modern-card:hover .stat-pill-v2 {
+  background: white;
+  border-color: var(--brand-accent);
+}
+
+.v2-val {
+  font-size: 1.15rem;
+  font-weight: 900;
+  color: #102C57;
+}
+
+.v2-lab {
+  font-size: 0.65rem;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: #828CA0;
+  font-weight: 800;
+}
+
+/* Footer CTA */
+.brand-card-footer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1.25rem;
+  padding-top: 0.5rem;
+}
+
+.cta-txt {
+  font-size: 0.95rem;
+  font-weight: 800;
+  color: #102C57;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.cta-icon-wrap {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: #102C57;
+  color: #FEFAF6;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.4s ease;
+}
+
+.brand-modern-card:hover .cta-icon-wrap {
+  transform: translateX(5px) rotate(360deg);
+  background: var(--brand-accent);
+  color: #ffffff;
+}
+
+/* ────────────────────────────────────────────────────────────────
+   ANIMATIONS
+   ──────────────────────────────────────────────────────────────── */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(15px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.animate-fadeIn {
+  animation: fadeIn 1s cubic-bezier(0.19, 1, 0.22, 1) forwards;
+}
+
+/* ────────────────────────────────────────────────────────────────
+   RESPONSIVE
+   ──────────────────────────────────────────────────────────────── */
+@media (max-width: 640px) {
+  .brand-modern-card {
+    padding: 2.5rem 1.5rem;
+    border-radius: 32px;
+  }
+  
+  .brand-logo-container {
+    width: 100px;
+    height: 100px;
+    margin-bottom: 2rem;
+  }
+  
+  .brand-name-title {
+    font-size: 1.5rem;
+  }
+  
+  .v2-val { font-size: 1rem; }
+}
+@media (max-width: 1024px) {
+  .hub-title {
+    font-size: 3.5rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .hub-title {
+    font-size: 2.75rem;
+  }
+
+  .hub-hero {
+    padding: 4rem 1rem;
+  }
+
+  .brand-card-grid {
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  }
+}
+
+@media (max-width: 480px) {
+  .hub-title {
+    font-size: 2.25rem;
+  }
+
+  .brand-card-grid {
+    grid-template-columns: 1fr;
+  }
+}

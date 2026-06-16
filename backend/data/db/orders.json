@@ -1,0 +1,110 @@
+[
+  {
+    "_id": "o1",
+    "user": "u3",
+    "userName": "dev vaghani",
+    "userEmail": "23se02ml214@ppsu.ac.in",
+    "orderItems": [
+      {
+        "name": "iPhone 14",
+        "qty": 1,
+        "image": "/images/phones/apple-iphone-14.jpg",
+        "price": 59900,
+        "product": "p1"
+      }
+    ],
+    "shippingAddress": {
+      "address": "H-502,shraddha Residency,",
+      "city": "Surat,Gujrat",
+      "postalCode": "395004",
+      "country": "India"
+    },
+    "paymentMethod": "cod",
+    "taxPrice": 10782,
+    "shippingPrice": 0,
+    "totalPrice": 70682,
+    "isPaid": true,
+    "paidAt": "2026-03-06T07:54:08.987Z",
+    "isDelivered": true,
+    "deliveredAt": "2026-03-06T07:54:15.720Z",
+    "paymentResult": {
+      "id": "manual",
+      "status": "COMPLETED",
+      "update_time": "2026-03-06T07:54:08.981Z",
+      "email_address": ""
+    },
+    "createdAt": "2026-03-06T07:53:49.406Z"
+  },
+  {
+    "_id": "o2",
+    "user": "u3",
+    "userName": "dev vaghani",
+    "userEmail": "23se02ml214@ppsu.ac.in",
+    "orderItems": [
+      {
+        "name": "iPhone 14",
+        "qty": 5,
+        "image": "/images/phones/apple-iphone-14.jpg",
+        "price": 59900,
+        "product": "p1"
+      }
+    ],
+    "shippingAddress": {
+      "address": "H-502,shraddha Residency,",
+      "city": "Surat,Gujrat",
+      "postalCode": "395004",
+      "country": "India"
+    },
+    "paymentMethod": "upi",
+    "taxPrice": 53910,
+    "shippingPrice": 0,
+    "totalPrice": 353410,
+    "isPaid": true,
+    "paidAt": "2026-03-06T07:56:01.499Z",
+    "isDelivered": true,
+    "deliveredAt": "2026-03-06T07:56:03.353Z",
+    "paymentResult": {
+      "id": "manual",
+      "status": "COMPLETED",
+      "update_time": "2026-03-06T07:56:01.495Z",
+      "email_address": ""
+    },
+    "createdAt": "2026-03-06T07:55:35.463Z"
+  },
+  {
+    "_id": "o3",
+    "user": "u3",
+    "userName": "dev vaghani",
+    "userEmail": "23se02ml214@ppsu.ac.in",
+    "orderItems": [
+      {
+        "name": "iPhone 14 Plus",
+        "qty": 1,
+        "image": "/images/phones/apple-iphone-14-plus.jpg",
+        "price": 64900,
+        "product": "p2"
+      }
+    ],
+    "shippingAddress": {
+      "address": "H-502,shraddha Residency,",
+      "city": "Surat,Gujrat",
+      "postalCode": "395004",
+      "country": "India"
+    },
+    "paymentMethod": "cod",
+    "taxPrice": 11682,
+    "shippingPrice": 0,
+    "totalPrice": 76582,
+    "isPaid": true,
+    "paidAt": "2026-03-10T04:55:21.388Z",
+    "isDelivered": true,
+    "deliveredAt": "2026-03-10T04:55:28.852Z",
+    "paymentResult": {
+      "id": "manual",
+      "status": "COMPLETED",
+      "update_time": "2026-03-10T04:55:21.370Z",
+      "email_address": ""
+    },
+    "createdAt": "2026-03-10T04:52:37.274Z"
+  }
+]

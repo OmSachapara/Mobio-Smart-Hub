@@ -1,0 +1,578 @@
+/* ═══════════════════════════════════════════════
+   SUPPORT INQUIRY PAGE — Premium Styles
+   Matches MOBIO SMART HUB design system
+═══════════════════════════════════════════════ */
+
+/* ── Page Shell ── */
+.si-page {
+  min-height: 100vh;
+  background: #f8f6f2;
+  padding-bottom: 80px;
+}
+
+/* ── Hero ── */
+.si-hero {
+  background: linear-gradient(135deg, #0d243f 0%, #102C57 60%, #1a3d73 100%);
+  padding: 48px 0 40px;
+  position: relative;
+  overflow: hidden;
+}
+.si-hero::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(ellipse at 20% 50%, rgba(218,192,163,0.10) 0%, transparent 60%),
+    radial-gradient(ellipse at 80% 20%, rgba(59,130,246,0.12) 0%, transparent 50%);
+  pointer-events: none;
+}
+.si-hero-inner {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  flex-wrap: wrap;
+  position: relative;
+  z-index: 1;
+}
+.si-back-btn {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: rgba(255,255,255,0.65);
+  background: rgba(255,255,255,0.08);
+  border: 1px solid rgba(255,255,255,0.12);
+  border-radius: 10px;
+  padding: 8px 16px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+  white-space: nowrap;
+}
+.si-back-btn:hover { background: rgba(255,255,255,0.15); color: #fff; }
+
+.si-hero-text { flex: 1; }
+.si-hero-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: rgba(218,192,163,0.15);
+  border: 1px solid rgba(218,192,163,0.3);
+  color: #DAC0A3;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  padding: 5px 12px;
+  border-radius: 100px;
+  margin-bottom: 14px;
+}
+.si-hero-text h1 {
+  font-size: clamp(1.6rem, 3vw, 2.4rem);
+  font-weight: 900;
+  color: #fff;
+  margin: 0 0 8px;
+  line-height: 1.2;
+}
+.si-gradient {
+  background: linear-gradient(90deg, #DAC0A3, #f0d9c0);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+.si-hero-text p {
+  color: rgba(255,255,255,0.65);
+  font-size: 14px;
+  margin: 0;
+}
+.si-new-btn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: #DAC0A3;
+  color: #102C57;
+  border: none;
+  border-radius: 14px;
+  padding: 13px 24px;
+  font-size: 14px;
+  font-weight: 800;
+  cursor: pointer;
+  transition: all 0.25s;
+  white-space: nowrap;
+  box-shadow: 0 4px 20px rgba(218,192,163,0.35);
+}
+.si-new-btn:hover {
+  background: #f0d9c0;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 28px rgba(218,192,163,0.5);
+}
+
+/* ── Stats Row ── */
+.si-stats-row {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  margin: 28px 0 24px;
+}
+.si-stat-card {
+  background: #fff;
+  border: 1px solid #eee;
+  border-radius: 16px;
+  padding: 20px 24px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  box-shadow: 0 2px 8px rgba(16,44,87,0.05);
+  transition: transform 0.2s;
+}
+.si-stat-card:hover { transform: translateY(-2px); }
+.si-stat-icon {
+  width: 46px; height: 46px;
+  border-radius: 12px;
+  background: rgba(16,44,87,0.07);
+  display: flex; align-items: center; justify-content: center;
+  color: #102C57;
+  flex-shrink: 0;
+}
+.si-stat-card.urgent .si-stat-icon { background: rgba(239,68,68,0.08); color: #EF4444; }
+.si-stat-card.done .si-stat-icon   { background: rgba(16,185,129,0.08); color: #10B981; }
+.si-stat-card h3 {
+  font-size: 28px; font-weight: 900;
+  color: #102C57; margin: 0; line-height: 1;
+}
+.si-stat-card p {
+  font-size: 10px; font-weight: 700;
+  letter-spacing: 0.1em; text-transform: uppercase;
+  color: #999; margin: 4px 0 0;
+}
+
+/* ── Tabs ── */
+.si-tabs {
+  display: flex;
+  gap: 4px;
+  border-bottom: 2px solid #e8e4dd;
+  margin-bottom: 28px;
+}
+.si-tab {
+  display: flex; align-items: center; gap: 7px;
+  padding: 12px 20px;
+  font-size: 13px; font-weight: 700;
+  color: #999; background: none; border: none;
+  border-bottom: 3px solid transparent;
+  cursor: pointer; transition: all 0.2s;
+  margin-bottom: -2px;
+  text-transform: capitalize;
+}
+.si-tab:hover { color: #102C57; }
+.si-tab.active { color: #102C57; border-bottom-color: #102C57; }
+
+/* ── Section Label ── */
+.si-section-label {
+  font-size: 11px; font-weight: 800;
+  letter-spacing: 0.12em; text-transform: uppercase;
+  color: #102C57; margin: 0 0 16px;
+}
+
+/* ── Empty State ── */
+.si-empty {
+  text-align: center;
+  padding: 72px 24px;
+  background: #fff;
+  border: 2px dashed #e0dbd2;
+  border-radius: 20px;
+}
+.si-empty-icon { color: #ccc; margin: 0 auto 20px; display: block; }
+.si-empty h3 { font-size: 22px; font-weight: 900; color: #102C57; margin: 0 0 8px; }
+.si-empty p  { color: #999; font-size: 14px; margin: 0 0 24px; }
+
+/* ── Tickets List ── */
+.si-tickets-list { display: flex; flex-direction: column; gap: 16px; }
+
+.si-ticket-card {
+  background: #fff;
+  border: 1px solid #ede9e1;
+  border-radius: 18px;
+  padding: 20px 24px;
+  box-shadow: 0 2px 10px rgba(16,44,87,0.04);
+  transition: box-shadow 0.2s, transform 0.2s;
+}
+.si-ticket-card:hover {
+  box-shadow: 0 6px 24px rgba(16,44,87,0.10);
+  transform: translateY(-2px);
+}
+.si-ticket-top {
+  display: flex; align-items: center; justify-content: space-between;
+  gap: 12px; margin-bottom: 12px; flex-wrap: wrap;
+}
+.si-ticket-id-wrap { display: flex; align-items: center; gap: 10px; }
+.si-ticket-id {
+  font-size: 11px; font-weight: 800;
+  letter-spacing: 0.08em; color: #102C57;
+  background: rgba(16,44,87,0.07);
+  padding: 4px 10px; border-radius: 8px;
+}
+.si-cat-chip {
+  display: inline-flex; align-items: center; gap: 6px;
+  padding: 4px 12px; border-radius: 100px;
+  font-size: 11px; font-weight: 700;
+  background: color-mix(in srgb, var(--cat-color) 10%, transparent);
+  color: var(--cat-color);
+  border: 1px solid color-mix(in srgb, var(--cat-color) 25%, transparent);
+}
+.si-status-pill {
+  font-size: 10px; font-weight: 800;
+  letter-spacing: 0.1em; text-transform: uppercase;
+  padding: 4px 12px; border-radius: 100px;
+}
+.si-status-pill.open   { background: #FEF2F2; color: #EF4444; }
+.si-status-pill.closed { background: #F0FDF4; color: #16A34A; }
+
+.si-ticket-subject {
+  font-size: 15px; font-weight: 800;
+  color: #102C57; margin: 0 0 6px;
+}
+.si-ticket-desc {
+  font-size: 13px; color: #6B7280;
+  margin: 0 0 12px; line-height: 1.6;
+}
+.si-ticket-meta {
+  display: flex; flex-wrap: wrap; align-items: center;
+  gap: 10px; margin-bottom: 14px; font-size: 12px; color: #999;
+}
+.si-priority-tag {
+  font-size: 11px; font-weight: 700;
+  padding: 3px 10px; border-radius: 100px;
+}
+.si-priority-tag.high   { background: #FEF2F2; color: #DC2626; }
+.si-priority-tag.medium { background: #FFFBEB; color: #D97706; }
+.si-priority-tag.low    { background: #EFF6FF; color: #3B82F6; }
+
+.si-ticket-actions {
+  display: flex; gap: 10px; flex-wrap: wrap;
+  padding-top: 14px; border-top: 1px solid #f0ece4;
+}
+.si-action-btn {
+  display: flex; align-items: center; gap: 6px;
+  padding: 8px 16px; border-radius: 10px;
+  font-size: 12px; font-weight: 700;
+  border: 1px solid #e0dbd2; background: #f8f6f2;
+  color: #555; cursor: pointer; transition: all 0.2s;
+}
+.si-action-btn:hover { background: #ede9e1; color: #102C57; }
+.si-action-btn.primary {
+  background: #102C57; color: #fff; border-color: transparent;
+}
+.si-action-btn.primary:hover { background: #1a3d73; }
+
+/* ── FAQ ── */
+.si-faq-section { padding-bottom: 32px; }
+.si-faq-list { display: flex; flex-direction: column; gap: 8px; margin-bottom: 32px; }
+.si-faq-item {
+  background: #fff; border: 1px solid #ede9e1;
+  border-radius: 14px; overflow: hidden;
+  transition: box-shadow 0.2s;
+}
+.si-faq-item.open { box-shadow: 0 4px 20px rgba(16,44,87,0.08); }
+.si-faq-q {
+  width: 100%; display: flex; align-items: center;
+  justify-content: space-between; padding: 18px 20px;
+  font-size: 14px; font-weight: 700; color: #102C57;
+  background: none; border: none; cursor: pointer;
+  text-align: left; gap: 12px;
+  transition: background 0.2s;
+}
+.si-faq-q:hover { background: #fafaf9; }
+.si-faq-a { padding: 0 20px 18px; }
+.si-faq-a p { font-size: 13px; color: #666; line-height: 1.7; margin: 0; }
+
+.si-contact-cta {
+  display: flex; align-items: center; gap: 16px;
+  background: linear-gradient(135deg, #0d243f, #102C57);
+  border-radius: 18px; padding: 24px 28px;
+  flex-wrap: wrap;
+}
+.si-cta-icon { color: #DAC0A3; flex-shrink: 0; }
+.si-contact-cta h4 { font-size: 16px; font-weight: 800; color: #fff; margin: 0 0 4px; }
+.si-contact-cta p  { font-size: 13px; color: rgba(255,255,255,0.6); margin: 0; }
+.si-contact-cta > div { flex: 1; }
+.si-contact-cta .btn { white-space: nowrap; background: #DAC0A3; color: #102C57; border: none; font-weight: 800; }
+.si-contact-cta .btn:hover { background: #f0d9c0; }
+
+/* ── Overlay ── */
+.si-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(10,20,40,0.6);
+  backdrop-filter: blur(8px);
+  z-index: 1000;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start; /* Switch to top alignment */
+  padding: 100px 20px 40px; /* Large top gutter to avoid header overlap */
+  overflow-y: auto; /* Enable scroll on backdrop if modal is tall */
+}
+
+/* ── Modal Wrapper (handles CSS centering — separate from Framer Motion) ── */
+.si-modal-wrapper {
+  z-index: 1001;
+  width: 100%;
+  max-width: 500px;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  margin-top: 0; 
+}
+
+/* ── Modal Box (no positioning — Framer Motion animates this safely) ── */
+.si-modal {
+  width: 100%;
+  background: #fff;
+  border-radius: 20px;
+  box-shadow: 0 30px 60px rgba(0,0,0,0.3);
+  display: flex;
+  flex-direction: column;
+  overflow: visible; /* Let inner form handle scrolling if needed */
+  border: 1px solid rgba(0,0,0,0.05);
+}
+.si-modal-header {
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 20px 24px;
+  gap: 16px;
+  background: #fafaf9;
+  border-bottom: 1px solid #eee;
+  border-top-left-radius: 20px; /* Match modal rounding */
+  border-top-right-radius: 20px;
+}
+.si-modal-header h2 {
+  font-size: 21px; 
+  font-weight: 900; 
+  color: #102C57; 
+  margin: 0;
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+}
+.si-modal-header p { 
+  font-size: 13px; 
+  color: #666; 
+  margin: 6px 0 0;
+  line-height: 1.4;
+}
+.si-close-btn {
+  flex-shrink: 0; width: 36px; height: 36px;
+  display: flex; align-items: center; justify-content: center;
+  border: 1px solid #e0dbd2; border-radius: 10px;
+  background: none; cursor: pointer;
+  color: #888; transition: all 0.2s;
+}
+.si-close-btn:hover { background: #f0ece4; color: #102C57; }
+
+/* ── Form ── */
+.si-form {
+  padding: 20px 24px;
+  /* No fixed height here, let the overlay scroll handle it */
+}
+.si-form-group { margin-bottom: 20px; }
+.si-form-group label {
+  display: block; font-size: 12px; font-weight: 800;
+  letter-spacing: 0.06em; color: #102C57;
+  text-transform: uppercase; margin-bottom: 10px;
+}
+.si-form-group label .req   { color: #EF4444; margin-left: 2px; }
+.si-form-group label .optional { color: #bbb; font-weight: 600; font-size: 11px; text-transform: none; letter-spacing: 0; }
+
+.si-form-group input,
+.si-form-group textarea {
+  width: 100%; padding: 12px 16px;
+  border: 1.5px solid #e0dbd2; border-radius: 12px;
+  font-size: 14px; color: #102C57;
+  background: #fafaf9;
+  outline: none; transition: border-color 0.2s, box-shadow 0.2s;
+  font-family: inherit;
+  resize: vertical;
+}
+.si-form-group input:focus,
+.si-form-group textarea:focus {
+  border-color: #102C57;
+  box-shadow: 0 0 0 3px rgba(16,44,87,0.08);
+  background: #fff;
+}
+.si-form-group input.error,
+.si-form-group textarea.error { border-color: #EF4444; }
+.si-error { font-size: 11px; color: #EF4444; font-weight: 600; margin-top: 5px; display: block; }
+
+.si-form-row {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 16px;
+}
+
+/* Category Grid */
+.si-cat-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+}
+.si-cat-btn {
+  display: flex; flex-direction: column; align-items: center; justify-content: center;
+  gap: 4px; padding: 12px 6px;
+  border: 1.5px solid #e0dbd2;
+  border-radius: 10px; background: #fafaf9;
+  font-size: 10px; font-weight: 700; color: #555;
+  cursor: pointer; transition: all 0.2s;
+  text-align: center; line-height: 1.2;
+}
+.si-cat-btn:hover { border-color: var(--cat-color); color: var(--cat-color); background: #fff; }
+.si-cat-btn.selected {
+  border-color: var(--cat-color);
+  background: color-mix(in srgb, var(--cat-color) 10%, white);
+  color: var(--cat-color);
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--cat-color) 15%, transparent);
+}
+
+/* Priority Row */
+.si-priority-row { display: flex; gap: 8px; flex-wrap: wrap; }
+.si-priority-btn {
+  flex: 1; min-width: 80px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px 12px; 
+  border-radius: 9px;
+  font-size: 11px; 
+  font-weight: 700;
+  border: 1.5px solid #e0dbd2; 
+  background: #fafaf9;
+  color: #555; 
+  cursor: pointer; 
+  transition: all 0.2s;
+  text-align: center;
+  line-height: 1.3;
+  word-break: break-word;
+  /* Removed white-space: nowrap to allow fitting in the box */
+}
+.si-priority-btn.selected.low    { border-color: #3B82F6; background: #EFF6FF; color: #2563EB; }
+.si-priority-btn.selected.medium { border-color: #F59E0B; background: #FFFBEB; color: #D97706; }
+.si-priority-btn.selected.high   { border-color: #EF4444; background: #FEF2F2; color: #DC2626; }
+.si-priority-btn:not(.selected):hover { border-color: #102C57; color: #102C57; }
+
+/* Form Footer */
+.si-form-footer {
+  display: flex; justify-content: flex-end; gap: 12px;
+  padding-top: 4px;
+}
+.si-submit-btn {
+  display: flex; align-items: center; gap: 8px;
+  min-width: 160px; justify-content: center;
+}
+.si-spinner {
+  width: 15px; height: 15px;
+  border: 2px solid rgba(255,255,255,0.35);
+  border-top-color: #fff;
+  border-radius: 50%;
+  animation: si-spin 0.6s linear infinite;
+  display: inline-block;
+}
+@keyframes si-spin { to { transform: rotate(360deg); } }
+
+/* ── Success ── */
+.si-success {
+  text-align: center;
+  padding: 40px 24px;
+}
+.si-success-icon {
+  width: 88px; height: 88px; border-radius: 50%;
+  background: linear-gradient(135deg, #D1FAE5, #A7F3D0);
+  display: flex; align-items: center; justify-content: center;
+  margin: 0 auto 20px;
+  color: #059669;
+  box-shadow: 0 8px 24px rgba(16,185,129,0.25);
+}
+.si-success h3 { font-size: 22px; font-weight: 900; color: #102C57; margin: 0 0 10px; }
+.si-success p  { font-size: 14px; color: #888; margin: 0; line-height: 1.6; }
+
+/* ── Responsive ── */
+@media (max-width: 768px) {
+  .si-hero-inner { flex-direction: column; align-items: flex-start; }
+  .si-new-btn { width: 100%; justify-content: center; }
+  .si-stats-row { grid-template-columns: 1fr; }
+  .si-cat-grid { grid-template-columns: repeat(2, 1fr); }
+  /* Bottom-sheet modal on mobile */
+  .si-modal-wrapper {
+    top: auto;
+    bottom: 0;
+    left: 0;
+    transform: none;
+    width: 100%;
+    max-height: 95vh;
+  }
+  .si-modal {
+    border-radius: 30px 30px 0 0; /* Extra rounded for mobile sheet */
+    max-height: 95vh;
+  }
+  .si-modal-header {
+    border-radius: 30px 30px 0 0;
+  }
+  .si-priority-row { flex-direction: column; }
+  .si-priority-btn { min-width: auto; }
+}
+/* ── Expanded View ── */
+.si-ticket-expanded {
+  overflow: hidden;
+}
+.si-expanded-content {
+  padding: 16px;
+  background: #f9fafb;
+  border-top: 1px solid #f3f4f6;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.si-detail-group label {
+  display: block;
+  font-size: 11px;
+  font-weight: 800;
+  color: #9ca3af;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-bottom: 6px;
+}
+.si-detail-group p {
+  font-size: 14px;
+  color: #374151;
+  line-height: 1.6;
+  margin: 0;
+}
+.si-detail-group.resolution {
+  padding: 12px;
+  background: #ecfdf5;
+  border: 1px solid #d1fae5;
+  border-radius: 12px;
+}
+.si-resolution-box p {
+  color: #065f46;
+  font-weight: 500;
+}
+.si-meta-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+.si-meta-grid span {
+  font-size: 12px;
+  color: #4b5563;
+  padding: 4px 10px;
+  background: #fff;
+  border: 1px solid #e5e7eb;
+  border-radius: 6px;
+}
+.si-meta-grid strong {
+  color: #111827;
+}
+
+/* Modal text wrapping tweaks */
+.si-cat-btn span {
+  text-align: center;
+  word-break: break-all;
+  line-height: 1.1;
+  max-width: 80px;
+}

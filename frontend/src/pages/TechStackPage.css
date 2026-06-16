@@ -1,0 +1,171 @@
+.tech-stack-page {
+    background-color: var(--bg-main);
+    color: var(--dark);
+    overflow-x: hidden;
+}
+
+.tech-hero {
+    position: relative;
+    padding: 10rem 0 6rem;
+    text-align: center;
+    background: radial-gradient(circle at 10% 20%, rgba(16, 44, 87, 0.03) 0%, transparent 40%),
+                radial-gradient(circle at 90% 80%, rgba(218, 192, 163, 0.05) 0%, transparent 40%);
+}
+
+.tech-hero .container {
+    position: relative;
+    z-index: 2;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 1.5rem;
+}
+
+.tech-hero h1 {
+    font-size: 4rem;
+    font-weight: 800;
+    margin: 1.5rem 0;
+    letter-spacing: -0.04em;
+    line-height: 1.1;
+}
+
+.tech-hero .hero-subtitle {
+    font-size: 1.25rem;
+    color: var(--text-secondary-color);
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+.mesh-gradient {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: 
+        radial-gradient(at 0% 0%, hsla(217,100%,78%,0.15) 0, transparent 50%), 
+        radial-gradient(at 50% 0%, hsla(225,100%,77%,0.15) 0, transparent 50%), 
+        radial-gradient(at 100% 0%, hsla(339,49%,30%,0.1) 0, transparent 50%);
+    filter: blur(100px);
+    z-index: 1;
+}
+
+.tech-layers {
+    padding: 4rem 0;
+}
+
+.tech-layers .container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 1.5rem;
+}
+
+.tech-group {
+    margin-bottom: 6rem;
+}
+
+.group-header {
+    margin-bottom: 3rem;
+}
+
+.group-header h2 {
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+    color: #102C57;
+}
+
+.group-header p {
+    font-size: 1.125rem;
+    color: var(--text-secondary-color);
+}
+
+.tech-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 2rem;
+}
+
+.tech-card {
+    background: rgba(255, 255, 255, 0.7);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(234, 219, 200, 0.5);
+    padding: 2.5rem;
+    border-radius: 24px;
+    transition: all 0.4s cubic-bezier(0.23, 1, 0.32, 1);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.02);
+}
+
+.tech-icon {
+    width: 56px;
+    height: 56px;
+    border-radius: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 1.5rem;
+}
+
+.tech-icon svg {
+    width: 28px;
+    height: 28px;
+}
+
+.tech-card h3 {
+    font-size: 1.25rem;
+    font-weight: 700;
+    margin-bottom: 0.75rem;
+}
+
+.tech-card p {
+    font-size: 0.95rem;
+    color: var(--text-secondary-color);
+    line-height: 1.5;
+}
+
+.tech-quote {
+    padding-bottom: 8rem;
+}
+
+.quote-box {
+    background: #102C57;
+    padding: 5rem 3rem;
+    border-radius: 40px;
+    text-align: center;
+    color: #FEFAF6;
+    position: relative;
+    overflow: hidden;
+}
+
+.quote-icon {
+    color: rgba(234, 219, 200, 0.2);
+    margin: 0 auto 2rem;
+}
+
+.quote-box blockquote {
+    font-size: 2rem;
+    font-weight: 600;
+    font-style: italic;
+    margin-bottom: 2rem;
+    line-height: 1.3;
+}
+
+.quote-box cite {
+    font-size: 1rem;
+    font-style: normal;
+    text-transform: uppercase;
+    letter-spacing: 0.2em;
+    opacity: 0.8;
+}
+
+@media (max-width: 1024px) {
+    .tech-hero h1 { font-size: 3.5rem; }
+    .quote-box blockquote { font-size: 1.75rem; }
+}
+
+@media (max-width: 768px) {
+    .tech-hero { padding: 8rem 0 4rem; }
+    .tech-hero h1 { font-size: 2.5rem; }
+    .tech-grid { grid-template-columns: 1fr; }
+    .quote-box { padding: 3rem 1.5rem; }
+    .quote-box blockquote { font-size: 1.5rem; }
+}
